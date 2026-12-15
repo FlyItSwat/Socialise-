@@ -1,0 +1,10 @@
+{
+  "name": "SOCIALISE",
+  "description": "SOCIALISE — Make something happen. Turn free time into unexpected real-world experiences, curated side quests, and spontaneous outings with friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
+
+
